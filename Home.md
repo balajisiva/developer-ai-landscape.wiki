@@ -5,6 +5,8 @@
 * [AWS Code Whisperer](https://aws.amazon.com/codewhisperer/)
 
 ## AI Powered Software Delivery Workflow
-[GitLab Duo](https://about.gitlab.com/gitlab-duo/)
-[Harness AIDA](https://www.harness.io/products/aida)
+* [GitLab Duo](https://about.gitlab.com/gitlab-duo/)
+* [Harness AIDA](https://www.harness.io/products/aida)
+
+
 
